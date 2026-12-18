@@ -1,5 +1,8 @@
 # MQTT-broker-setup-and-ESP32-publish-subscribe-
 
+Name: HARI KARTHIK S
+Register Number: 212224080017
+
 ## Aim
 
 To establish MQTT communication between ESP32 and an MQTT broker using publish and subscribe methods.
